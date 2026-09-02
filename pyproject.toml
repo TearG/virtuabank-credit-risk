@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "datarisk"
+version = "0.1.0"
+description = "Migrated to Poetry"
+authors = ["Vanes <vanes@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+"pandas" = "*"
+"numpy" = "*"
+"scikit-learn" = "*"
+"lightgbm" = "*"
+"matplotlib" = "*"
+"seaborn" = "*"
+"shap" = "*"
+"scipy" = "*"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
